@@ -1,1 +1,5 @@
-Welcome to the verovio wiki!
+## Content
+
+* [Building instruction](https://github.com/rism-ch/verovio/wiki/Building-instructions)
+* [Coding guidelines](https://github.com/rism-ch/verovio/blob/master/doc/guidelines.md)
+* [Writing an importer](https://github.com/rism-ch/verovio/blob/master/doc/importer.md)
