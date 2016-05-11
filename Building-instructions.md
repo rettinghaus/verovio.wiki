@@ -1,5 +1,3 @@
-#Buidling instructions
-
 ## Command-line tool
                     
 To build the command-line tool with CMake, run:
@@ -21,4 +19,35 @@ $ cmake . -DNO_PAE_SUPPORT=OFF
 
 ### XCode
 
-For OS X users, there is also an XCode 4 project in the Verovio root directory.
+For OS X users, there is also an XCode project in the Verovio root directory.
+
+##JavaScript toolkit
+
+To build the JavaScript toolkit you need to have the <a href="http://www.emscripten.org" target="_blank">Emscripten</a> compiler installed on your machine. Then run:
+```
+$ cd emscripten
+$ ./build.sh
+```
+The toolkit will be written to:
+```
+./emscripten/build/verovio-toolkit.js
+```
+        
+## Building the Python toolkit
+To build the Python toolkit you need to have swig and swig-python installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>) and the Python distutils package. Then, to build it in-place, run:
+```
+$ cd python
+$ python setup.py build_ext --inplace
+```
+
+If you want to install it, run:
+```
+$ cd python
+$ python setup.py build_ext
+$ sudo python setup.py install
+```
+
+For building it without Plain and Easy support (without <code>regex.h</code>), run:
+```
+$ python setup.py build_ext --inplace --define NO_PAE_SUPPORT
+```
