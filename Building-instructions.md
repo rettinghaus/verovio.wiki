@@ -17,6 +17,16 @@ For building it without Plain and Easy support (without <code>regex.h</code>), r
 $ cmake . -DNO_PAE_SUPPORT=ON
 ```
 
+To allow PAE support again, you must run the command
+
+```bash
+$ cmake . -DNO_PAE_SUPPORT=OFF
+```
+
+since running `cmake .` will not clear the state of the define variable.
+
+Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT`.
+
 ### XCode
 
 For OS X users, there is also an XCode project in the Verovio root directory.
