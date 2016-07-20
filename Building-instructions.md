@@ -14,7 +14,7 @@ $ ./verovio --help
 
 For building it without Plain and Easy support (without <code>regex.h</code>), run:
 ```
-$ cmake . -DNO_PAE_SUPPORT=OFF
+$ cmake . -DNO_PAE_SUPPORT=ON
 ```
 
 ### XCode
