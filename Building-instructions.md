@@ -36,7 +36,7 @@ For OS X users, there is also an XCode project in the Verovio root directory.
 To build the JavaScript toolkit you need to have the <a href="http://www.emscripten.org" target="_blank">Emscripten</a> compiler installed on your machine. Then run:
 ```
 $ cd emscripten
-$ ./build.sh
+$ ./buildToolkit
 ```
 The toolkit will be written to:
 ```
