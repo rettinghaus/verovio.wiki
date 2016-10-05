@@ -44,7 +44,7 @@ The toolkit will be written to:
 ```
         
 ## Building the Python toolkit
-To build the Python toolkit you need to have swig and swig-python installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>) and the Python distutils package. Then, to build it in-place, run:
+To build the Python toolkit you need to have swig and swig-python installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>) and the Python distutils package.  To install SWIG in OS X using [Homebrew](http://brew.sh), type the command `brew install swig`. Then, to build it in-place, run:
 ```
 $ cd python
 $ python setup.py build_ext --inplace
