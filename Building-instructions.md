@@ -61,3 +61,22 @@ For building it without Plain and Easy support (without <code>regex.h</code>), r
 ```
 $ python setup.py build_ext --inplace --define NO_PAE_SUPPORT
 ```
+
+## Building the Java toolkit
+To build the Java toolkit you need to have swig and swig-java installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>). Then, to build it, run:
+
+```
+$ cd java
+$ mvn package
+$ mvn package
+```
+
+Note the `mvn package` command needs to be run twice. You can test it with the MEI and PAE examples. For example:
+
+```
+$ cd example-mei
+$ javac -cp .:../target/VerovioToolkit-0.9.13.jar main.java
+$ java -cp .:../target/VerovioToolkit-0.9.13.jar main
+```
+
+This should write an output.svg file in the current directory. The PAE example will write the SVG to the standard output.
