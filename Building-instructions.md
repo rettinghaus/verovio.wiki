@@ -7,6 +7,10 @@ $ cmake .
 $ make
 $ sudo make install
 ```
+By default the executable is not stripped. To strip it during the installation do
+```
+$ sudo make install/strip
+```
 For seeing the command-line options, run:
 ```
 $ ./verovio --help
