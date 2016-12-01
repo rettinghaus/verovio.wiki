@@ -35,6 +35,13 @@ Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT
 
 For OS X users, there is also an XCode project in the Verovio root directory.
 
+### Visual Studio
+
+* Install [CMake](https://cmake.org)
+* Go into the tools folder of Verovio
+* Execute cmake -DNO_PAE_SUPPORT=ON . (add -DCMAKE_GENERATOR_PLATFORM=x64 for a x64 solution)
+* Use the resulting Verovio.sln with Visual Studio
+
 ##JavaScript toolkit
 
 To build the JavaScript toolkit you need to have the <a href="http://www.emscripten.org" target="_blank">Emscripten</a> compiler installed on your machine. Then run:
