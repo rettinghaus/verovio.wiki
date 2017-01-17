@@ -29,11 +29,11 @@ $ cmake . -DNO_PAE_SUPPORT=OFF
 
 since running `cmake .` will not clear the state of the define variable.
 
-Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT`.
+Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT`. Also, to use the MusicXML Humdrum importer by default instead of the direct MusicXML importer, add `-DMUSICXML_DEFAULT_HUMDRUM=ON`.
 
 ### XCode
 
-For OS X users, there is also an XCode project in the Verovio root directory.
+For OS X users, there is also an XCode project in the Verovio root directory. By default, humdrum support is turned off in XCode. To turn in on, remove the `NO_HUMDRUM_SUPPORT` preprocessor macro.
 
 ### Visual Studio
 
@@ -47,12 +47,14 @@ For OS X users, there is also an XCode project in the Verovio root directory.
 To build the JavaScript toolkit you need to have the <a href="http://www.emscripten.org" target="_blank">Emscripten</a> compiler installed on your machine. Then run:
 ```
 $ cd emscripten
-$ ./buildToolkit
+$ ./buildToolkit -H
 ```
 The toolkit will be written to:
 ```
 ./emscripten/build/verovio-toolkit.js
 ```
+
+Building without `-H` will include the Humdrum support, which increases the size of the toolkit by about one third.
         
 ## Building the Python toolkit
 To build the Python toolkit you need to have swig and swig-python installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>) and the Python distutils package.  To install SWIG in OS X using [Homebrew](http://brew.sh), type the command `brew install swig`. Then, to build it in-place, run:
