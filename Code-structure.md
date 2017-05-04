@@ -1,1 +1,1 @@
-The code structure documentation is available at [http://www.verovio.org/doxygen/html/](http://www.verovio.org/doxygen/html/).
+The code structure documentation is available at [http://rism-ch.org/verovio-doxygen/html/](http://rism-ch.org/verovio-doxygen/html/).
