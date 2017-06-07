@@ -22,3 +22,6 @@ Notational refinement to think about later.
 https://github.com/rism-ch/verovio/issues/517
 A fine point that can be done later.
 
+* Lowest visual note versus lowest pitch:
+https://github.com/rism-ch/verovio/issues/566
+Not very common, so refine later.
