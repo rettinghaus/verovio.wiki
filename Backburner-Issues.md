@@ -12,3 +12,13 @@ This can currently be done with `verovio file.krn -t mei --all-pages --no-layout
 * Layout cleaning option
 https://github.com/rism-ch/verovio/issues/461
 This is useful, but very low priority.
+
+
+* Alternate encoding of trill accidental placement:
+https://github.com/rism-ch/verovio/issues/500
+Notational refinement to think about later.
+
+* Data type alternates for verovio options:
+https://github.com/rism-ch/verovio/issues/517
+A fine point that can be done later.
+
