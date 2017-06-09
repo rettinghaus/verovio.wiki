@@ -4,4 +4,4 @@
 * [Contribution guidelines](https://github.com/rism-ch/verovio/blob/master/doc/contributing.md)
 * [Coding guidelines](https://github.com/rism-ch/verovio/blob/master/doc/guidelines.md)
 * [Writing an importer](https://github.com/rism-ch/verovio/blob/master/doc/importer.md)
-* [Backburnder issues](https://github.com/rism-ch/verovio/wiki/Backburner-Issues)
+* [Backburner issues](https://github.com/rism-ch/verovio/wiki/Backburner-Issues): low-priority implementation issues to deal with in the future.
