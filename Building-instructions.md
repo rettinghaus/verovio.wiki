@@ -31,18 +31,19 @@ since running `cmake .` will not clear the state of the define variable.
 
 Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT`. Also, to use the MusicXML Humdrum importer by default instead of the direct MusicXML importer, add `-DMUSICXML_DEFAULT_HUMDRUM=ON`.
 
-### XCode
+## XCode
 
 For OS X users, there is also an XCode project in the Verovio root directory. By default, humdrum support is turned off in XCode. To turn in on, remove the `NO_HUMDRUM_SUPPORT` preprocessor macro.
 
-### Visual Studio
+## Visual Studio
 
 * Install [CMake](https://cmake.org)
 * Go into the tools folder of Verovio
 * Execute `cmake . -DNO_PAE_SUPPORT=ON` (add `-DCMAKE_GENERATOR_PLATFORM=x64` for a x64 solution)
 * Use the resulting Verovio.sln with Visual Studio
 
-##JavaScript toolkit
+
+## JavaScript toolkit
 
 To build the JavaScript toolkit you need to have the <a href="http://www.emscripten.org" target="_blank">Emscripten</a> compiler installed on your machine. Then run:
 ```
