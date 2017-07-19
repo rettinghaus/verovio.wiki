@@ -4,16 +4,16 @@ _Note that this document is under construction and may not be accurate as of Jul
 
 ## Root Directory:
 
-* **./data:** Contains all the data for fonts, which is used by verovio during execution. The path must be set using the -r option.
-* **./doc:** Files pertaining to the documentation, including markdown files etc.
-* **./emscripten:** Emscripten files used for compiliation to Javascript
-* **./fonts:** The source files for the music fonts and related scripts
-* **./include:** Include files (.h) for the libraries, and verovio files (vrv)
-* **./java:** Files pertaining to the java bindings
-* **./libmei:** Files generated from the MEI schema from the customized version of libmei for verovio
-* **./python:** Files pertaining to the python bindings 
-* **./src:** The source files, for more details see the following section
-* **./tools:** Cmake files for command line tool
+* [**./data:**](https://github.com/rism-ch/verovio/tree/master/data) Contains all the data for fonts, which is used by verovio during execution. The path must be set using the -r option.
+* [**./doc:**](https://github.com/rism-ch/verovio/tree/master/doc) Files pertaining to the documentation, including markdown files etc.
+* [**./emscripten:**](https://github.com/rism-ch/verovio/tree/master/emscripten) Emscripten files used for compiliation to Javascript
+* [**./fonts:**](https://github.com/rism-ch/verovio/tree/master/fonts) The source files for the music fonts and related scripts
+* [**./include:**](https://github.com/rism-ch/verovio/tree/master/include) Include files (.h) for the libraries, and verovio files (vrv)
+* [**./java:**](https://github.com/rism-ch/verovio/tree/master/java) Files pertaining to the java bindings
+* [**./libmei:**](https://github.com/rism-ch/verovio/tree/master/libmei) Files generated from the MEI schema from the customized version of libmei for verovio
+* [**./python:**](https://github.com/rism-ch/verovio/tree/master/python) Files pertaining to the python bindings 
+* [**./src:**](https://github.com/rism-ch/verovio/tree/master/src) The source files, for more details see the following section
+* [**./tools:**](https://github.com/rism-ch/verovio/tree/master/tools) Cmake files for command line tool
 
 ### Other paths of note:
 
