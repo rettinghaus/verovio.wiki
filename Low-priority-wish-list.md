@@ -29,3 +29,7 @@ Not very common, so refine later.
 * Partial-beam direction
 https://github.com/rism-ch/verovio/issues/449
 fine point on beam styling.
+
+* Support for unrestricted number and placement of artic elements
+https://github.com/rism-ch/verovio/issues/680
+See discussion in the issue
