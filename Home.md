@@ -6,4 +6,4 @@
 * [Code structure](https://github.com/rism-ch/verovio/wiki/Code-Structure)
 * [Code documentation](http://rism-ch.org/verovio-doxygen/html/) (Doxygen generated documentation)
 * [Writing an importer](https://github.com/rism-ch/verovio/blob/master/doc/importer.md)
-* [Backburner issues](https://github.com/rism-ch/verovio/wiki/Backburner-Issues) (low-priority implementation issues to deal with in the future)
+* [Low priority wish-list](https://github.com/rism-ch/verovio/wiki/Backburner-Issues) (low-priority implementation issues to deal with in the future)
