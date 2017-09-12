@@ -28,6 +28,6 @@ _[This is only for MEI support, not sure about humdrum or musicxml]_
 
 * Add the if statement + include in the view_element.cpp, in the function 'drawLayerElement'
 
-* Create the respective Draw* function for your element in either view_element.cpp or in its own file, such as view_neume.cpp [See [https://github.com/rism-ch/verovio/wiki/Adding-rendering-for-elements](this page) for more information on this step].
+* Create the respective Draw* function for your element in either view_element.cpp or in its own file, such as view_neume.cpp [See [this page](https://github.com/rism-ch/verovio/wiki/Adding-rendering-for-elements) for more information on this step].
 
 After these steps, your MEI element should be able to be read into the data structure, and rendered based on your code in your draw function.
