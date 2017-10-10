@@ -31,7 +31,7 @@ since running `cmake .` will not clear the state of the define variable.
 
 Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT`. Also, to use the MusicXML Humdrum importer by default instead of the direct MusicXML importer, add `-DMUSICXML_DEFAULT_HUMDRUM=ON`.
 
-For usage instructions, please check the following page on the verovio website: [[Link]](http://www.verovio.org/command-line.xhtml)
+For usage instructions, please check the following page on the verovio website: [Link](http://www.verovio.org/command-line.xhtml)
 
 ## XCode
 
