@@ -33,3 +33,5 @@ fine point on beam styling.
 * Support for unrestricted number and placement of artic elements
 https://github.com/rism-ch/verovio/issues/680
 See discussion in the issue
+
+* Make webassembly the default whenever available: https://github.com/rism-ch/verovio/issues/804
