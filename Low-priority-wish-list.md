@@ -35,3 +35,5 @@ https://github.com/rism-ch/verovio/issues/680
 See discussion in the issue
 
 * Make webassembly the default whenever available: https://github.com/rism-ch/verovio/issues/804
+
+* Align CMN and mensural: alignment of CMN and mensuration
