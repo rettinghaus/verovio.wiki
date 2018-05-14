@@ -82,7 +82,7 @@ $ python setup.py build_ext --inplace --define NO_PAE_SUPPORT
 To build the Java toolkit you need to have swig and swig-java installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>). Then, to build it, run:
 
 ```
-$ cd java
+$ cd bindings/java
 $ mvn package
 $ mvn package
 ```
@@ -91,8 +91,8 @@ Note the `mvn package` command needs to be run twice. You can test it with the M
 
 ```
 $ cd example-mei
-$ javac -cp .:../target/VerovioToolkit-0.9.13.jar main.java
-$ java -cp .:../target/VerovioToolkit-0.9.13.jar main
+$ javac -cp .:../target/VerovioToolkit-2.0.0.jar main.java
+$ java -cp .:../target/VerovioToolkit-2.0.0.jar main
 ```
 
 This should write an output.svg file in the current directory. The PAE example will write the SVG to the standard output.
