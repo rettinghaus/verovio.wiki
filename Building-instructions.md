@@ -62,13 +62,13 @@ Building without `-H` will include the Humdrum support, which increases the size
 ## Building the Python toolkit
 To build the Python toolkit you need to have swig and swig-python installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>) and the Python distutils package.  To install SWIG in OS X using [Homebrew](http://brew.sh), type the command `brew install swig`. Then, to build it in-place, run:
 ```
-$ cd python
+$ cd bindings/python
 $ python setup.py build_ext --inplace
 ```
 
 If you want to install it, run:
 ```
-$ cd python
+$ cd bindings/python
 $ python setup.py build_ext
 $ sudo python setup.py install
 ```
