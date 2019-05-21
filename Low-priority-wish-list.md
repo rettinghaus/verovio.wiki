@@ -37,3 +37,12 @@ See discussion in the issue
 * Make webassembly the default whenever available: https://github.com/rism-ch/verovio/issues/804
 
 * Align CMN and mensural: alignment of CMN and mensuration
+
+* Justify systems
+https://github.com/rism-ch/verovio/issues/1011
+
+* XML IDs for spanning items in SVG renderings 
+https://github.com/rism-ch/verovio/issues/496
+
+* AdjustPageWidth option
+https://github.com/rism-ch/verovio/issues/272
