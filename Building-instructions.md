@@ -96,3 +96,5 @@ $ java -cp .:../target/VerovioToolkit-2.0.0.jar main
 ```
 
 This should write an output.svg file in the current directory. The PAE example will write the SVG to the standard output.
+
+See [this](https://github.com/rism-ch/verovio/issues/996) issue for SVG output problems on non US Ubuntu.
