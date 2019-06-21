@@ -15,7 +15,6 @@
 
 * [Adding new element tags](https://github.com/rism-ch/verovio/wiki/Adding-new-element-tags)
 * [Adding rendering for elements](https://github.com/rism-ch/verovio/wiki/Adding-rendering-for-elements)
-* [Adding new SMuFL SVGs](https://github.com/rism-ch/verovio/wiki/Adding-new-SMuFL-SVGs)
 
 ### Old Documentation 
 
