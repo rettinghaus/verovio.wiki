@@ -98,3 +98,26 @@ $ java -cp .:../target/VerovioToolkit-2.0.0.jar main
 This should write an output.svg file in the current directory. The PAE example will write the SVG to the standard output.
 
 See [this](https://github.com/rism-ch/verovio/issues/996) issue for SVG output problems on non US Ubuntu.
+
+## CocoaPods
+
+You can use [CocoaPods](http://cocoapods.org/) to install `Verovio` by adding it to your to your `Podfile`:
+
+```ruby
+platform :ios, '12.0'
+use_frameworks!
+target 'MyApp' do
+	pod 'Verovio', :git => 'https://github.com/rism-ch/verovio.git', :branch => 'develop'
+end
+```
+
+Then, run the following command:
+
+```bash
+$ pod install
+```
+
+To use Verovio in your iOS project import
+```bash
+#import <Verovio/Verovio-umbrella.h>
+```
