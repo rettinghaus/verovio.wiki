@@ -58,6 +58,12 @@ The toolkit will be written to:
 ```
 
 Building without `-H` will include the Humdrum support, which increases the size of the toolkit by about one third. In that case, the output will be written to `verovio-toolkit-hum.js`.
+
+## NPM
+
+The latest stable version is available via [NPM](https://www.npmjs.com/package/verovio)
+
+    $ npm install verovio
         
 ## Building the Python toolkit
 To build the Python toolkit you need to have swig and swig-python installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>) and the Python distutils package.  To install SWIG in OS X using [Homebrew](http://brew.sh), type the command `brew install swig`. Then, to build it in-place, run:
