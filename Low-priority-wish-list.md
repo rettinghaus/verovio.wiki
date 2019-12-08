@@ -38,9 +38,6 @@ See discussion in the issue
 
 * Align CMN and mensural: alignment of CMN and mensuration
 
-* Justify systems
-https://github.com/rism-ch/verovio/issues/1011
-
 * XML IDs for spanning items in SVG renderings 
 https://github.com/rism-ch/verovio/issues/496
 
