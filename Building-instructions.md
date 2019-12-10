@@ -128,4 +128,10 @@ To use Verovio in your iOS project import
 #import <Verovio/Verovio-umbrella.h>
 ```
 
-See [https://github.com/Noroxs/VerovioExample](https://github.com/Noroxs/VerovioExample) for an example how to use it.
+See [https://github.com/Noroxs/VerovioExample](https://github.com/Noroxs/VerovioExample) for an example how to use it. To build and run the example, you need to:
+
+* Navigate in the Terminal to the cloned directory
+* Execute pod update
+* Open the VerovioExample.xcworkspace and NOT the VerovioExample.xcodeproj
+* Build and Run on any simulator or device
+
