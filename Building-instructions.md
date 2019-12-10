@@ -127,3 +127,5 @@ To use Verovio in your iOS project import
 ```bash
 #import <Verovio/Verovio-umbrella.h>
 ```
+
+See [https://github.com/Noroxs/VerovioExample](https://github.com/Noroxs/VerovioExample) for an example how to use it.
