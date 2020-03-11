@@ -59,7 +59,7 @@ The toolkit will be written to:
 
 Building without `-H` will include the Humdrum support, which increases the size of the toolkit by about one third. In that case, the output will be written to `verovio-toolkit-hum.js`.
 
-If you are building with another option set than previously, or if you want to regenerate the makefiles, add the option `-M'.
+If you are building with another option set than previously, or if you want to regenerate the makefiles, add the option `-M`.
 
 ## NPM
 
