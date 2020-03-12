@@ -3,7 +3,7 @@
 To build the command-line tool with CMake, run:
 ```
 $ cd tools
-$ cmake .
+$ cmake ../cmake
 $ make
 $ sudo make install
 ```
@@ -18,20 +18,22 @@ $ ./verovio --help
 
 For building it without Plain and Easy support (without <code>regex.h</code>), run:
 ```
-$ cmake . -DNO_PAE_SUPPORT=ON
+$ cmake ../cmake -DNO_PAE_SUPPORT=ON
 ```
 
 To allow PAE support again, you must run the command
 
 ```bash
-$ cmake . -DNO_PAE_SUPPORT=OFF
+$ cmake ../cmake -DNO_PAE_SUPPORT=OFF
 ```
 
-since running `cmake .` will not clear the state of the define variable.
+since running `cmake ../cmake` will not clear the state of the define variable.
 
 Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT`. Also, to use the MusicXML Humdrum importer by default instead of the direct MusicXML importer, add `-DMUSICXML_DEFAULT_HUMDRUM=ON`.
 
 For usage instructions, please check the following page on the verovio website: [Link](http://www.verovio.org/command-line.xhtml)
+
+(Until version 2.6.0, the cmake command was `cmake .` and not `cmake ../cmake`)
 
 ## XCode
 
@@ -41,7 +43,7 @@ For OS X users, there is also an XCode project in the Verovio root directory. By
 
 * Install [CMake](https://cmake.org)
 * Go into the tools folder of Verovio
-* Execute `cmake . -DNO_PAE_SUPPORT=ON` (add `-DCMAKE_GENERATOR_PLATFORM=x64` for a x64 solution)
+* Execute `cmake ../cmake -DNO_PAE_SUPPORT=ON` (add `-DCMAKE_GENERATOR_PLATFORM=x64` for a x64 solution)
 * Use the resulting Verovio.sln with Visual Studio
 
 
