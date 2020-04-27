@@ -97,12 +97,12 @@ $ mvn package
 $ mvn package
 ```
 
-Note the `mvn package` command needs to be run twice. You can test it with the MEI and PAE examples. For example:
+Note the `mvn package` command needs to be run twice. You can test it with the MEI and PAE examples. For example – replace `X.X.X` with the appropriate version number:
 
 ```
 $ cd example-mei
-$ javac -cp .:../target/VerovioToolkit-2.0.0.jar main.java
-$ java -cp .:../target/VerovioToolkit-2.0.0.jar main
+$ javac -cp .:../target/VerovioToolkit-X.X.X.jar main.java 
+$ java -cp .:../target/VerovioToolkit-X.X.X.jar main
 ```
 
 This should write an output.svg file in the current directory. The PAE example will write the SVG to the standard output.
