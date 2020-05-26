@@ -38,8 +38,5 @@ See discussion in the issue
 
 * Align CMN and mensural: alignment of CMN and mensuration
 
-* XML IDs for spanning items in SVG renderings 
-https://github.com/rism-ch/verovio/issues/496
-
 * AdjustPageWidth option
 https://github.com/rism-ch/verovio/issues/272
