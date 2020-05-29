@@ -40,3 +40,7 @@ See discussion in the issue
 
 * AdjustPageWidth option
 https://github.com/rism-ch/verovio/issues/272
+
+* Render only a specific part of a score
+https://github.com/rism-ch/verovio/issues/1304
+
