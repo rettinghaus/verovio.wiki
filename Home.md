@@ -9,12 +9,13 @@
 ### Code Documentation
 
 * [Code structure](https://github.com/rism-ch/verovio/wiki/Code-Structure)
-* [Code documentation](http://rism-ch.org/verovio-doxygen/html/) (Doxygen generated documentation)
+* [Code documentation](http://rism-ch.org/verovio-doxygen/html/) (Doxygen generated documentation for the develop branch)
 
 ### Examples of contributions
 
 * [Adding new element tags](https://github.com/rism-ch/verovio/wiki/Adding-new-element-tags)
 * [Adding rendering for elements](https://github.com/rism-ch/verovio/wiki/Adding-rendering-for-elements)
+* [Adding SMuFL glyphs](https://github.com/rism-ch/verovio/wiki/Adding-smufl-glyphs)
 
 ### Old Documentation 
 
