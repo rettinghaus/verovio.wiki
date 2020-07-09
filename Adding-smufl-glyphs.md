@@ -23,7 +23,7 @@ Open the file `./fonts/supported.xsl` and uncomment the glyph(s) you added to Le
 
 ### Extract the glyphs from the SVG font
 
-Run the script `./fonts/generate_all.sh` (from `./fonts/). This will extract all the glyphs from the SVG font file and calculate the their bounding boxes. You should now see you glyphs in `./data/` and in `./include/vrv/smufl.h`
+Run the script `./fonts/generate_all.sh` (from `./fonts/`). This will extract all the glyphs from the SVG font file and calculate the their bounding boxes. You should now see you glyphs in `./data/` and in `./include/vrv/smufl.h`
 
 
 
