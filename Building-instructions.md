@@ -1,12 +1,19 @@
 ## Command-line tool
+
+## OSX or Linux
                     
 To build the command-line tool with CMake, run:
 ```
 $ cd tools
 $ cmake ../cmake
 $ make
+```
+To install the executable and the resource files, run:
+```
 $ sudo make install
 ```
+(If you do not install it and run it from a specific directory, you need to use the `-r` option to set the appropriate resource directory)
+
 By default the executable is not stripped. To strip it during the installation do
 ```
 $ sudo make install/strip
@@ -34,6 +41,28 @@ Likewise, the Humdrum importer can be turned on/off by using `NO_HUMDRUM_SUPPORT
 For usage instructions, please check the following page on the verovio website: [Link](http://www.verovio.org/command-line.xhtml)
 
 (Until version 2.6.0, the cmake command was `cmake .` and not `cmake ../cmake`)
+
+### Windows (10)
+
+Install:
+
+* [Microsoft C++ Build Tools] (https://visualstudio.microsoft.com/visual-cpp-build-tools)
+* [make] (https://sourceforge.net/projects/gnuwin32/)
+
+Run the following commands from the _x86 Native Tools Command Prompt for VS_ (with administrator priveleges):
+
+```
+cd <sourceCode>/tools 
+cmake ../cmake -G "NMake Makefiles"
+nmake
+nmake install
+```
+After the installation, add `<sourceCode>/tools` to the [PATH](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/) of your system.
+
+When running the commands, the resource path should be provided explicitly: 
+```
+-r "C:/Program Files (x86)/Verovio/share/verovio"
+```
 
 ## XCode
 
