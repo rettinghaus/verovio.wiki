@@ -7,6 +7,8 @@ All SMuFL glyphs used by Verovio have to be available in the Leipzig font. For a
 
 Make sure you always add glyphs **only** in the develop-leipzig branch because conflict solving is problematic with the process of adding a glyph, in particular for the Leipzig font file. For this reason, make sure you always pull the latest version from the develop-leipzig branch before starting your work and do not wait too long before making a PR. If changes have been made in between, you will need to add your glyphs again.
 
+When making a PR, always add an image (e.g., screenshot of FontForge) showing the glyphs.
+
 ### Adding the glyph to the Leipzig font file
 
 The file is `./fonts/Leipzig-5.2.sfd` and should be edited with [FontForge](https://fontforge.org/). Very often it is possible to copy another existing glyph as basis for the new glyph. Leipzig is visually lighter and thinner than Bravura and new glyphs have to follow this design choice. Do not copy glyphs from Bravura. Make sure the font is valid by running "Element => "Find Problems...".
