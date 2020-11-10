@@ -117,6 +117,18 @@ For building it without Plain and Easy support (without <code>regex.h</code>), r
 $ python setup.py build_ext --inplace --define NO_PAE_SUPPORT
 ```
 
+### Building with CMake
+
+The Python toolkit can be built with CMake, which can be significantly faster because of parallel processing. However, you need at least version 3.13 of CMake for this to work. The steps are:
+```
+$ cd bindings
+$ cmake ../cmake -B python -DBUILD_AS_PYTHON=ON
+$ cd python
+$ make -j8
+```
+
+*Installation with CMake has not be tested yet*
+
 ## Building the Java toolkit
 To build the Java toolkit you need to have swig and swig-java installed on your machine (see <a href="http://swig.org" target="_blank">SWIG</a>). Then, to build it, run:
 
