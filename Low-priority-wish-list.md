@@ -3,16 +3,13 @@
 https://github.com/rism-ch/verovio/issues/249 
 This can currently be done with a small page height plus adjust page height.
 
-
-* Have a non-cast off default for mei output:
+* ~~Have a non-cast off default for mei output:
 https://github.com/rism-ch/verovio/issues/222
-This can currently be done with `verovio file.krn -t mei --all-pages --no-layout` 
-
+This can currently be done with `verovio file.krn -t mei --all-pages --no-layout`~~
 
 * Layout cleaning option
 https://github.com/rism-ch/verovio/issues/461
 This is useful, but very low priority.
-
 
 * Alternate encoding of trill accidental placement:
 https://github.com/rism-ch/verovio/issues/500
@@ -38,9 +35,12 @@ See discussion in the issue
 
 * Align CMN and mensural: alignment of CMN and mensuration
 
-* AdjustPageWidth option
-https://github.com/rism-ch/verovio/issues/272
+* ~~AdjustPageWidth option
+https://github.com/rism-ch/verovio/issues/272~~
 
 * Render only a specific part of a score
 https://github.com/rism-ch/verovio/issues/1304
+
+* Build and distribute Python pip package of verovio 
+https://github.com/rism-ch/verovio/issues/1798
 
