@@ -42,6 +42,19 @@ For usage instructions, please check the following page on the verovio website: 
 
 (Until version 2.6.0, the cmake command was `cmake .` and not `cmake ../cmake`)
 
+#### Uninstall a previous version
+
+To uninstall a previously installed version of Verovio from the system, run:
+```bash
+rm -f /usr/local/bin/verovio
+rm -rf /usr/local/share/verovio
+```
+
+Occasionally there are problems with updates necessary to the `Makefile` when compiling a new version of verovio with make. It may be necessary to clear out the automatically generated cmake files and regenerate them. To do that, run:
+```bash
+rm -rf CMakeFiles CMakeCache.txt Makefile cmake_install.cmake
+```
+
 ### Windows (10)
 
 Install:
