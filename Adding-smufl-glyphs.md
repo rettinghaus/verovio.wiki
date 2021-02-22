@@ -3,7 +3,6 @@ All SMuFL glyphs used by Verovio have to be available in the Leipzig font. For a
 1) Add the glyph to the Leipzig font file
 2) Generate the Leipzig font as SVG font
 3) Add the glyph to the list of supported glyph in the XSL list
-4) Extract the glyphs from the SVG font
 
 Make sure you always add glyphs **only** in the develop-leipzig branch because conflict solving is problematic with the process of adding a glyph, in particular for the Leipzig font file. For this reason, make sure you always pull the latest version from the develop-leipzig branch before starting your work and do not wait too long before making a PR. If changes have been made in between, you will need to add your glyphs again.
 
@@ -23,9 +22,9 @@ From FontForge, export the with menu "File" => "Generate Fonts..." and select "S
 
 Open the file `./fonts/supported.xsl` and uncomment the glyph(s) you added to Leipzig. The XSL file is then used to extract the glyphs supported by Verovio
 
-### Extract the glyphs from the SVG font
+### Make a PR to the develop-leipzig branch
 
-Run the script `./fonts/generate_all.sh` (from `./fonts/`). This will extract all the glyphs from the SVG font file and calculate the their bounding boxes. You should now see your glyphs in `./data/` and in `./include/vrv/smufl.h`
+Once the PR will have been merged, the glyphs will be extracted from the SVG font by running the script `./fonts/generate_all.sh` (from `./fonts/`). This will extract all the glyphs from the SVG font file and calculate the their bounding boxes. When this is done you will see your glyphs in `./data/` and in `./include/vrv/smufl.h`
 
 
 
