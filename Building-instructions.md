@@ -1,2 +1,2 @@
-The instruction are now available [here](https://book.verovio.org/installing-or-building-from-sources/)
+The instructions are now available [here](https://book.verovio.org/installing-or-building-from-sources/)
 
