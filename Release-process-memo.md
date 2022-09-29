@@ -5,7 +5,7 @@
 Files to correct:
 * CHANGELOG.md - add release date
 * Verovio.podspec - update the version
-* bindings/iOS/all.h - recompile from xcode to make sure all headers are up-to-date
+* bindings/iOS/all.h - recompile the VerovioFramework from xcode to make sure all headers are up-to-date
 * bindings/java/pom.xml - update version
 * codemeta.json - update version and date
 * emscripten/npm/package.json - update version
