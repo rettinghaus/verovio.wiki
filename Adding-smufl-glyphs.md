@@ -1,1 +1,0 @@
-The instructions are now available [here](https://book.verovio.org/contributing/)
