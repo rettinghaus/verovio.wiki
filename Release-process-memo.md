@@ -47,15 +47,19 @@ Copy the changelog and add the `*.zip` files
 
 ## Truncate history of verovio.org (optional)
 
-Find the previous but one sha, then do
-
-sha=xxxxx
+Find the previous the SHA_TO_TRUNCATE_TO of the previous release, then do
+```
+sha=SHA_TO_TRUNCATE_TO
 git checkout --orphan temp $sha
 git commit -m "Truncate history to version "
 git rebase --onto temp $sha gh-pages
-
-Check with `git status`
-Do `git push -f`
+# Check with 
+git status
+```
+If everything is fine, do
+```
+git push -f
+```
 
 ## Publish NPM
 
