@@ -82,7 +82,7 @@ Tag verovio-libmei:develop with the release version
 
 Merge verovio-libmei:develop into verovio-libmei:master
 
-# Update book
+## Update book
 
 Merge `develop` into `master`.
 
@@ -102,7 +102,7 @@ python3 -m pip uninstall verovio
 
 Delete previous development versions in https://test.pypi.org/manage/project/verovio/releases/
 
-# Start next dev
+## Start next development
 
 Files to correct:
 * CHANGELOG.md - add release date
@@ -112,7 +112,7 @@ Files to correct:
 * include/vrvdef.h - upcoming version
 * bindings/python/.pypi-version
 
-# Update branches
+## Update branches
 
 ```
 develop-tab
