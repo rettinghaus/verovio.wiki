@@ -76,6 +76,8 @@ cd $artifact-wheels
 twine upload *
 ```
 
+Delete previous development versions in https://test.pypi.org/manage/project/verovio/releases/
+
 ## Update verovio-doxygen:release
 
 Merge verovio-doxygen:develop into verovio-doxygen:release
@@ -103,8 +105,6 @@ python3 scripts/generate-mei-support.py release
 # uninstall verovio with
 python3 -m pip uninstall verovio
 ```
-
-Delete previous development versions in https://test.pypi.org/manage/project/verovio/releases/
 
 ## Start next development
 
