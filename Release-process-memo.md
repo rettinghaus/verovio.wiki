@@ -1,6 +1,6 @@
-# Merge develop into master
+## Merge develop into master
 
-## Update some files
+### Update some files
 
 Files to correct:
 * CHANGELOG.md - add release date
@@ -11,13 +11,13 @@ Files to correct:
 * emscripten/npm/package.json - update version
 * include/vrvdef.h - update version
 
-# Commit and build 
+## Commit and build 
 
 Commit the master branch and push to the verovio repository.
 
 Build Verovio from xcode in order to generate the release commit value via the `git_commit.h` script.
 
-# Build the JavaScript toolkit locally
+## Build the JavaScript toolkit locally
 
 From the `./emscripten` directory, run (with the appropriate VERSION):
 ```
@@ -32,7 +32,7 @@ Copy the files to the `verovio.org` repository in:
 * `./javascript/VERSION/`
 * `./javascript/latest`
 
-# Update gh-pages
+## Update gh-pages
 
 Update test-suite loaders and comparison page in:
 * _includes/test-version.html (defaultOptions and loadExample)
@@ -41,7 +41,7 @@ Update test-suite loaders and comparison page in:
 
 Commit and push to verovio.org repository.
 
-# Create the release on GH
+## Create the release on GH
 
 Copy the changelog and add the `*.zip` files
 
@@ -57,25 +57,30 @@ git rebase --onto temp $sha gh-pages
 Check with `git status`
 Do `git push -f`
 
-# Publish NPM
+## Publish NPM
 
 npm publish in ./emscripten/npm
 
-# Publish PyPi builds
+## Publish PyPi builds
 
-artifact= (from https://github.com/rism-digital/verovio/actions/runs/id)
+The ARTIFACT number should be retrieved from https://github.com/rism-digital/verovio/actions/runs/id
+
+```
+artifact="ARTIFACT"
 python3 get-pypi-artifacts.py $artifact
 cd $artifact-wheels
 twine upload *
+```
 
-# Update verovio-doxygen:release
+## Update verovio-doxygen:release
 
-merge verovio-doxygen:develop into verovio-doxygen:release
+Merge verovio-doxygen:develop into verovio-doxygen:release
 
-# Tag LibMEI repo
+## Tag LibMEI repo
 
-tag verovio-libmei:develop with the release version
-merge verovio-libmei:develop into verovio-libmei:master
+Tag verovio-libmei:develop with the release version
+
+Merge verovio-libmei:develop into verovio-libmei:master
 
 # Update book
 
@@ -109,7 +114,8 @@ Files to correct:
 
 # Update branches
 
+```
 develop-tab
 develop-mensural
-develop-leipzig
 develop-pypi
+```
