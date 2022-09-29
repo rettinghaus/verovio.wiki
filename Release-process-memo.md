@@ -45,7 +45,7 @@ Commit and push to verovio.org repository.
 
 Copy the changelog and add the `*.zip` files
 
-# Truncate history of verovio.org
+## Truncate history of verovio.org (optional)
 
 Find the previous but one sha, then do
 
