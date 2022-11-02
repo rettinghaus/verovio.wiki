@@ -26,6 +26,7 @@ version="VERSION"
 ./buildToolkit -c -H -l -M -v $version
 ./buildToolkit -c -w -M -v $version
 ./buildToolkit -c -H -w -M -v $version
+./buildNpmPackage
 ```
 
 Copy the files to the `verovio.org` repository in:
