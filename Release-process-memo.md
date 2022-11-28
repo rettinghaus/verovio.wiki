@@ -79,6 +79,18 @@ twine upload *
 
 Delete previous development versions in https://test.pypi.org/manage/project/verovio/releases/
 
+## Update Homebrew Formula
+
+Run:
+
+```
+brew bump-formula-pr verovio --url="https://github.com/rism-digital/verovio/archive/refs/tags/version-{$version-number}.tar.gz"
+```
+
+Where `{$version-number}` should be replaced with the version of the release, e.g., `3.13.0`. This should open a PR on the homebrew GH page.
+
+**NB**: As of 28 Nov. 2022 this is untested. The instructions should be updated if necessary and this note removed on the next release.
+
 ## Update verovio-doxygen:release
 
 Merge verovio-doxygen:develop into verovio-doxygen:release
