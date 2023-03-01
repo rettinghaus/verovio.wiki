@@ -36,10 +36,10 @@ See discussion in the issue
 * Align CMN and mensural: alignment of CMN and mensuration
 
 * ~~AdjustPageWidth option
-<https://github.com/rism-ch/verovio/issues/272~~>
+<https://github.com/rism-ch/verovio/issues/272>~~
 
 * ~~Render only a specific part of a score
-<https://github.com/rism-ch/verovio/issues/1304~~>
+<https://github.com/rism-ch/verovio/issues/1304>~~
 
 * ~~Build and distribute Python pip package of verovio
-<https://github.com/rism-ch/verovio/issues/1798~~>
+<https://github.com/rism-ch/verovio/issues/1798>~~
